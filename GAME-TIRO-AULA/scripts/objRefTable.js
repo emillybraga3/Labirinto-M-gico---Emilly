@@ -1,0 +1,73 @@
+const C3 = self.C3;
+self.C3_GetObjectRefTable = function () {
+	return [
+		C3.Plugins.Sprite,
+		C3.Behaviors.EightDir,
+		C3.Behaviors.scrollto,
+		C3.Behaviors.Orbit,
+		C3.Behaviors.Sin,
+		C3.Behaviors.solid,
+		C3.Behaviors.Bullet,
+		C3.Plugins.Text,
+		C3.Behaviors.Anchor,
+		C3.Plugins.Mouse,
+		C3.Plugins.System.Cnds.EveryTick,
+		C3.Plugins.Sprite.Acts.SetTowardPosition,
+		C3.Plugins.Mouse.Exps.X,
+		C3.Plugins.Mouse.Exps.Y,
+		C3.Plugins.Mouse.Cnds.OnClick,
+		C3.Plugins.Sprite.Acts.Spawn,
+		C3.Plugins.System.Cnds.Every,
+		C3.Plugins.Sprite.Cnds.OnCollision,
+		C3.Plugins.Sprite.Acts.Destroy,
+		C3.Plugins.System.Acts.ResetGlobals,
+		C3.Plugins.System.Acts.Wait,
+		C3.Plugins.System.Acts.RestartLayout,
+		C3.Plugins.System.Acts.AddVar,
+		C3.Plugins.Text.Acts.SetText,
+		C3.Plugins.System.Cnds.CompareVar,
+		C3.Plugins.Sprite.Acts.SetVisible,
+		C3.Plugins.Sprite.Acts.SetCollisions,
+		C3.Plugins.System.Acts.GoToLayout
+	];
+};
+self.C3_JsPropNameTable = [
+	{"8Direções": 0},
+	{CentrarEm: 0},
+	{JOGADOR: 0},
+	{CHAVE: 0},
+	{Órbita: 0},
+	{Senóide: 0},
+	{INIMIGO: 0},
+	{PORTAL: 0},
+	{Sólido: 0},
+	{SOLIDOS: 0},
+	{Projétil: 0},
+	{tiro_inimigo: 0},
+	{TIRO_JOGADOR: 0},
+	{FASE2: 0},
+	{Âncora: 0},
+	{PONTOS: 0},
+	{MOUSE: 0},
+	{fundo: 0},
+	{inimigos: 0},
+	{chaveportal: 0},
+	{destravachave: 0},
+	{inimigos2: 0},
+	{chaveportal2: 0},
+	{destravachave2: 0}
+];
+
+self.InstanceType = {
+	JOGADOR: class extends self.ISpriteInstance {},
+	CHAVE: class extends self.ISpriteInstance {},
+	INIMIGO: class extends self.ISpriteInstance {},
+	PORTAL: class extends self.ISpriteInstance {},
+	SOLIDOS: class extends self.ISpriteInstance {},
+	tiro_inimigo: class extends self.ISpriteInstance {},
+	TIRO_JOGADOR: class extends self.ISpriteInstance {},
+	FASE2: class extends self.ITextInstance {},
+	PONTOS: class extends self.ITextInstance {},
+	MOUSE: class extends self.IInstance {},
+	fundo: class extends self.ISpriteInstance {}
+}
